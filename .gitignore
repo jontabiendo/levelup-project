@@ -6,3 +6,6 @@ __pycache__/
 .vscode/
 /instance/dev.db
 dev.db
+
+# Dependencies: installed with npm install, never committed
+node_modules/
